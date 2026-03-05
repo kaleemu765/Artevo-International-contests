@@ -1,0 +1,90 @@
+/* ARTEVO Logo Styles */
+.artevo-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Arial', sans-serif;
+  text-decoration: none;
+  color: #2C3E50;
+}
+
+.logo-icon {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #8E44AD, #2C3E50);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.logo-main {
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #2C3E50, #8E44AD);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
+}
+
+.logo-sub {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #F39C12;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.logo-tagline {
+  font-size: 0.6rem;
+  color: #7F8C8D;
+  font-style: italic;
+  margin-top: 2px;
+}
+
+/* Dark version for footer */
+.artevo-logo.dark {
+  color: white;
+}
+
+.artevo-logo.dark .logo-sub {
+  color: #F39C12;
+}
+
+.artevo-logo.dark .logo-tagline {
+  color: #BDC3C7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .artevo-logo {
+    gap: 8px;
+  }
+  
+  .logo-icon {
+    font-size: 2rem;
+    width: 50px;
+    height: 50px;
+  }
+  
+  .logo-main {
+    font-size: 1.4rem;
+  }
+  
+  .logo-sub {
+    font-size: 0.6rem;
+  }
+  
+  .logo-tagline {
+    font-size: 0.5rem;
+  }
+}
